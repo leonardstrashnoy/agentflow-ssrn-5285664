@@ -39,7 +39,27 @@ interaction.
 logical primitives, parallel execution via prompts, agent self-learning
 
 \section{Introduction}
-% Port body from published/ssrn-5285664.pdf as you revise.
+No-code programming -- that is, programming without code or traditional systems such as Python, C\#, or R -- enables information analysis through natural language, without requiring technical expertise. AgentFlow is our new approach to no-code programming, implemented via structured pseudocode in natural language. In this framework, the role of a programming system and interpreter is performed by an LLM (large language model), and instead of actual code, logical primitives are used: Condition (If-Else), Loop (For), Function, Label, Goto.
+
+This framework can be applied to data analysis, text processing, forecasting, trend detection, and virtually any task that can be described using logical language. It allows transforming ordinary queries into structured prompts; building swarms of agents that solve tasks simultaneously or sequentially; simulating parallel execution through structured text; introducing internal agent memory for learning and adaptation; and producing structured output suitable for further use.
+
+No-code programming is a paradigm that enables functionality creation without writing code, using visual interfaces or natural language \cite{elkamouchi2023}. The framework described in \cite{lande2025nocode} proposes a structured approach to behavior construction through primitives: Condition, Loop, Function, Label, Goto. These elements form the basis for logical process control, similar to classical programming constructs, but expressed via natural-language pseudocode.
+
+Such an approach can be applied both for educational purposes and in real-world analysis systems where users require high adaptability for non-technical individuals.
+
+Agent-based modeling has long been used in artificial intelligence \cite{li2024survey,amirkhani2022,han2024,lande2024swarm}, particularly in tasks involving prediction, data processing, and automated decision-making.
+
+A classical agent system includes properties such as each agent having its own role, internal state, sensors (input), actuators (output), and communication with other agents.
+
+AgentFlow introduces a new version of the agent model, where agents are created through natural language, without the need for technical implementation. Interaction occurs via structured prompts, and execution is handled by an LLM acting as a programming environment.
+
+Although LLMs have a sequential architecture, by properly structuring prompts it is possible to simulate parallel task execution \cite{kim2024}. This is achieved by explicitly defining each execution branch, treating individual parts as separate entities, and combining results at a single final node -- the moderator.
+
+In AgentFlow, this principle is implemented through structured pseudocode, allowing precise control over logic and generating clear, structured output.
+
+Memory systems in agent models allow past tasks to be stored, errors analyzed, and performance improved over time. In Machine Learning terms, this corresponds to reward/punishment systems, where an agent’s state is formed based on past interactions \cite{shakya2023}.
+
+AgentFlow introduces internal agent memory \cite{zhang2024} that stores past tasks, generates accuracy statistics, and is used for behavioral adaptation. This represents a step toward agent self-organization -- where agents not only execute tasks but also learn from experience.
 
 \section{Methodology}
 \subsection{Basic primitives of no-code programming}
